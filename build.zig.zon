@@ -1,0 +1,17 @@
+.{
+    .name = .mmw,
+    .version = "0.0.1",
+    .fingerprint = 0xa17c701431167367,
+    .minimum_zig_version = "0.17.0",
+    .dependencies = .{
+        .vaxis = .{
+            .url = "git+https://github.com/rockorager/libvaxis.git#b18c13187bc6ead8d2c48d31f72012a840d2d71f",
+            .hash = "vaxis-0.6.0-BWNV_NQ8DgCFaUMqri_7Hq7u-XBmgcuVwykT4DCDolJh",
+        },
+    },
+    .paths = .{
+        "build.zig",
+        "build.zig.zon",
+        "src",
+    },
+}
