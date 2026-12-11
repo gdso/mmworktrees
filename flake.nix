@@ -41,6 +41,7 @@
           default = pkgs.mkShell {
             packages = [
               pkgs.zigpkgs."0.17.1"
+              pkgs.zls_0_17
             ];
           };
         }
